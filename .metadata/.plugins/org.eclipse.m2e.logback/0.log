@@ -1,0 +1,7 @@
+2026-07-28 21:04:02,579 [Worker-0: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2026-07-28 21:04:09,272 [Worker-7: Setup check] INFO  o.a.h.c.h.i.c.HttpRequestRetryExec - ex-0000000002 recoverable I/O exception (java.net.SocketException) caught when sending request to https://raw.githubusercontent.com:443;request will be automatically re-executed in 0 MILLISECONDS (exec count 2)
+2026-07-28 21:14:58,423 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2026-08-04 15:32:30,776 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2026-08-10 12:46:38,367 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2026-08-10 13:09:14,753 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-08-10 19:40:41,375 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
